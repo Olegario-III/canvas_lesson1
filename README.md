@@ -30,4 +30,17 @@ A simple HTML5 Canvas starter project. Perfect for learning or building 2D games
 - Add score system
 - Make it a Snake, Pong, Flappy Bird clone, or your own idea!
 
-## 📁 Project Structure
+
+## 📝 Code Highlights
+
+- Canvas element with fixed dimensions
+- 2D rendering context ready for drawing
+- Basic shape drawing example included
+
+---
+
+**Start building your game today!**  
+
+Simple, lightweight, and fun. Fork it, experiment, and level up your JavaScript & Canvas skills.
+
+Made with ❤️ for game developers and learners.
